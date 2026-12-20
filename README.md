@@ -1,12 +1,12 @@
 # Anton Novikov / Антон Новиков
 
-**Senior DevOps Engineer** · Kubernetes and AWS EKS platforms
+**AI Infrastructure & Platform Operations Engineer** · Internal DevOps Platform (IDP) and FinOps
 
 I design and run Kubernetes platforms: GitOps with ArgoCD and FluxCD, Terraform, CI/CD and observability. Right now I am responsible for an AWS/EKS reference architecture with 25+ clusters at Finstar Financial Group. 8 years in infrastructure.
 
-**Senior DevOps-инженер** · платформы на Kubernetes и AWS EKS. 8 лет в инфраструктуре: Kubernetes, AWS EKS, Terraform, GitOps, CI/CD, мониторинг.
+**AI Infrastructure & Platform Operations Engineer** · Internal DevOps Platform (IDP) и FinOps. 8 лет в инфраструктуре: Kubernetes, AWS EKS, Terraform, GitOps, CI/CD, мониторинг.
 
-📍 Da Nang, Vietnam (UTC+7) · open to remote roles and relocation
+📍 Phnom Penh, Cambodia (UTC+7) · open to remote roles and relocation
 
 - Website: [antonnovikov.com](https://antonnovikov.com/) · [на русском](https://antonnovikov.com/ru/)
 - Resume: [English](https://cv.antonnovikov.com/resume) · [Русский](https://cv.antonnovikov.com/resume-ru)
